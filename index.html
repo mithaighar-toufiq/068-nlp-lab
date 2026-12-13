@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#068 NLP Lab — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg class="logo" viewBox="0 0 64 64" role="img" aria-label="NLP Lab logo"><rect x="6" y="6" width="52" height="52" fill="none" stroke="#17665c" stroke-width="3"/><path d="M16 22h32M16 32h24M16 42h28" stroke="#e0a100" stroke-width="5"/><circle cx="47" cy="42" r="5" fill="#17665c"/></svg>
+<div><div class="kicker">#068 · Intermediate</div><h1>NLP Lab</h1><div>Rule-based text analysis, entirely in your browser.</div></div></header>
+<main>
+<p class="note"><strong>Honest label:</strong> This is a <strong>rule-based</strong> lab — tokenization, a fixed stopword list, word counts, TF-IDF maths and a small sentiment lexicon. It is not a trained language model and makes no network calls.</p>
+<div class="grid">
+<section class="card"><h2>Documents</h2>
+<label for="docInput">Add a document (paste any text)</label>
+<textarea id="docInput" placeholder="e.g. The quick brown fox jumps over the lazy dog."></textarea>
+<div class="err" id="error" role="alert"></div>
+<button id="addDoc">Add document</button><button id="sampleBtn" class="alt">Load sample documents</button>
+<button id="clearBtn" class="alt">Clear all</button>
+<p><label><input type="checkbox" id="useStop" checked> Remove stopwords (the, and, of…)</label></p>
+<button id="analyzeBtn">Analyze corpus</button>
+<div id="docList"><p class="empty">No documents yet. Add one above or load the samples.</p></div>
+</section>
+<section class="card"><h2>Results</h2><div id="results"><p class="empty">Nothing analyzed yet. Add at least one document, then press Analyze.</p></div></section>
+</div></main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
